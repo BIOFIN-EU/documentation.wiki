@@ -1,17 +1,17 @@
 **Wiki Home**
 
-- [Home Page](<https://github.com/BIOFIN-EU/documentation/wiki/pages/Home-Page>)
+- [Home Page](<https://github.com/BIOFIN-EU/documentation/wiki/Home-Page>)
 
 **Technology and Infrastructure**
 
-- [Tech Stack and Deployments](<https://github.com/BIOFIN-EU/documentation/wiki/pages/Technical-Stack-And-Deployments>)
-- [Infrastructure Diagrams](<https://github.com/BIOFIN-EU/documentation/wiki/pages/Infrastructure-Diagrams>)
+- [Tech Stack and Deployments](<https://github.com/BIOFIN-EU/documentation/wiki/Technical-Stack-And-Deployments>)
+- [Infrastructure Diagrams](<https://github.com/BIOFIN-EU/documentation/wiki/Infrastructure-Diagrams>)
 
 **Project Management**
 
-- [Key Information](<https://github.com/BIOFIN-EU/documentation/wiki/pages/Project-Management>)
+- [Key Information](<https://github.com/BIOFIN-EU/documentation/wiki/Project-Management>)
 
 **Guides**
 
-- [Features](https://github.com/BIOFIN-EU/documentation/wiki/pages/Features)
+- [Features](https://github.com/BIOFIN-EU/documentation/wiki/Features)
 
