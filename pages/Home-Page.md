@@ -1,6 +1,6 @@
 ![BIOFIN-EU Logo](https://github.com/BIOFIN-EU/documentation/wiki/images/logo.png "The BIOFIN-EU Logo")
 
-# 🌍 Welcome to the BIOFIN-EU Wiki (WP4)
+# 🌍 Welcome to the BIOFIN-EU Dashboard Wiki 
 
 Welcome to the official technical documentation for the **BIOFIN-EU** project dashboard.
 Here you'll find key resources, guidance, documentation, and collaboration tools for the technical development and integration of biodiversity data into financial systems.
@@ -18,8 +18,6 @@ Here you'll find key resources, guidance, documentation, and collaboration tools
 ---
 
 ## 📁 Navigation
-
-This Wiki mirrors the structure defined in `_sidebar.md` — ensuring that links dynamically reflect all key documentation sections:
 
 **Wiki Home**
 
