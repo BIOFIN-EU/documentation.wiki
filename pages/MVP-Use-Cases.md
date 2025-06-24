@@ -22,10 +22,13 @@ By using actual use cases instead of abstract features, we ensure the MVP delive
 
 ## 📄 Where to Find the Use Cases
 
-The currently defined use cases are maintained in the following document:
+The currently defined use cases are maintained in the following document. 
 
+👉 [MVP Use Case Definitions](https://ulcampus.sharepoint.com/:w:/r/sites/ULBioFIN-EU/Shared%20Documents/Dashboard%20Design/Dashboard%20Design%20%26%20Development.docx?d=wf1857c0a41e649e4920c3a0bff1dbe49&csf=1&web=1&e=EMI0sD "MVP Use Case Definitions") 
 
-👉 [MVP Use Case Definitions](https://github.com/BIOFIN-EU/documentation/wiki/documents/MVP-Use-Cases.docx "MVP Use Case Definitions") 
+> ⚠️ **Access Restricted**
+>
+> You must have access to the **BIOFIN-EU SharePoint** to view this document.
 
 ---
 
