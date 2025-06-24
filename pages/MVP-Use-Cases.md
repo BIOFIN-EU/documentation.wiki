@@ -25,7 +25,7 @@ By using actual use cases instead of abstract features, we ensure the MVP delive
 The currently defined use cases are maintained in the following document:
 
 
-👉 [MVP Use Case Definitions](https://github.com/BIOFIN-EU/documentation/wiki/documents\MVP-Use-Cases.docx "MVP Use Case Definitions") 
+👉 [MVP Use Case Definitions](https://github.com/BIOFIN-EU/documentation/wiki/documents/MVP-Use-Cases.docx "MVP Use Case Definitions") 
 
 ---
 
