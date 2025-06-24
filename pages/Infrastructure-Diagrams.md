@@ -17,9 +17,9 @@ The 1st level of the C4 model gives a high-level overview of the scope of the ar
 The framework's high-level architecture is depicted in Figure 2, providing an overview of conceptual layers (e.g., Databases and Interfaces) and their interactions. These layers are named "containers" in the C4 model, not to be confused with Docker containers. The diagram illustrates the various layers or "containers" that constitute the system infrastructure and API. 
 
 
-Interfaces represent the external points of interaction with the system. These interfaces facilitate data input, system configuration, and output visualisation. The diagram illustrates the connection between users, contributors, and the system through these interfaces. For example, the upload form interface allows contributors to upload Knowledge Objects and their metadata. 
+Interfaces represent the external points of interaction with the system. These interfaces facilitate data input, system configuration, and output visualisation. The diagram illustrates the connection between users, contributors, and the system through these interfaces. For example, an upload form interface allows lenders, borrowers or operators to key information including geographical, financial or other to the BIOFIN dashboard, as well as key documents including certifications. 
  
-At the system's core, the API layer serves as a bridge between different components. It enables communication and data exchange via web addresses or "endpoints" within the BIOFIN-EU platform, each of which perform a different task, for example, store a Knowledge Object or access metadata. 
+At the system's core, the API layer serves as a bridge between different components. It enables communication and data exchange via web addresses or "endpoints" within the BIOFIN-EU platform, each of which perform a different task, for example, store a Document or access NBS metadata. 
 
 The databases store the actual or "physical" data the platform receives or extracts from each source/input in a "physical" layer, and transformed or "logical" data, for example, for enrichment with references ontologies and vocabularies, is stored in a "logical layer". 
 
