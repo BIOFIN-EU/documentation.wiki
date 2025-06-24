@@ -11,6 +11,11 @@
 
 - [Key Information](<https://github.com/BIOFIN-EU/documentation/wiki/Project-Management>)
 
+**Key Supporting Documentation**
+
+- [Dashboard Users](https://github.com/BIOFIN-EU/documentation/wiki/Dashboard-Users)
+
+
 **Guides**
 
 - [Features](https://github.com/BIOFIN-EU/documentation/wiki/Features)

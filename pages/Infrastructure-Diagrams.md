@@ -10,7 +10,7 @@ The following sub sections of this page introduce the current versions of the fi
 
 The 1st level of the C4 model gives a high-level overview of the scope of the architecture, its users and external dependencies. Although perhaps a simple and obvious representation of the BIOFIN-EU, this level makes clear the primary users of the platform and their role concerning the high-level representation of requirements for the platform itself. This level is one of the first figures included in core technical documentation. It is set at a deliberately high level of abstraction to give a simple overview of the platform and its primary users and interactions with developers and stakeholders with little or no background knowledge of the BIOFIN-EU project. 
 
-![C4 Level 1 Context](COMPLETE "BIOFIN-EU: C4 Level 1 Context")
+![C4 Level 1 Context](https://github.com/BIOFIN-EU/documentation/wiki/images/C4-Level1.jpg "BIOFIN-EU: C4 Level 1 Context")
 
 ### C4 Level 2 – Container	 
 
@@ -26,7 +26,7 @@ The databases store the actual or "physical" data the platform receives or extra
 Different database implementations (e.g., SQL and NoSQL) accommodate structured and unstructured data, allowing for efficient storage and retrieval. 
 
 
-![C4 Level 2 Container](COMPLETE "BIOFIN-EU: C4 Level 2 Container") 
+![C4 Level 2 Container](https://github.com/BIOFIN-EU/documentation/wiki/images/C4-Level2.jpg "BIOFIN-EU: C4 Level 2 Container") 
 
 
 ### C4 Level 3 – Component	 
@@ -39,7 +39,14 @@ In this level of the C4 model, each component contains an overview of the featur
 
 #### C4 Level 3 – Component - Services
 
-![C4 Level 3 Services](COMPLETE "BIOFIN-EU: C4 Level 3 Services") 
+# 🚧 Documentation Under Development
 
-Service Level Endpoints receive API requests from the main API Gateway and perform the necessary actions to return an output based on a set of given inputs. 
+The Level 3 diagrams are under development while the MVP iterations are still in progress
+
+Content may be incomplete, outdated, or subject to change. We’re working on:
+- The components / services required to build the BIOFIN-EU features
+- Adding infrastructure diagrams
+- Writing technical and functional descriptions
+
+📌 Please check back soon for updates.
 
