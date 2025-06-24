@@ -1,4 +1,4 @@
-![BIOFIN-EU Logo](https://github.com/BIOFIN-EU/documentation/wiki/images/logo.jpg "The BIOFIN-EU Logo")
+![BIOFIN-EU Logo](https://github.com/BIOFIN-EU/documentation/wiki/images/logo.png "The BIOFIN-EU Logo")
 
 
 **Welcome to the BIOFIN-EU Wiki Page for WP4**
