@@ -54,3 +54,6 @@ Here you'll find key resources, guidance, documentation, and collaboration tools
 > 📎 Please ensure you're logged in with the appropriate credentials.
 
 ---
+
+
+![EU Funding](https://github.com/BIOFIN-EU/documentation/wiki/images/EU-Funding.png "EU Funding Disclaimer")
